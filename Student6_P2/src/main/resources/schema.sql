@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS fsd2;
+USE fsd2;
+
+CREATE TABLE IF NOT EXISTS employee_directory (
+    emp_id INT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    department VARCHAR(50) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    salary DECIMAL(10, 2) NOT NULL
+);
